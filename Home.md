@@ -1,1 +1,5 @@
-Welcome to the aptik wiki!
+* Introduction
+* [Installation](Installation)
+* [Donation Features](Donation-Features)
+
+
