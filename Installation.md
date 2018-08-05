@@ -1,9 +1,8 @@
 ## Installation
 
-### Ubuntu-based Distributions (Ubuntu, Linux Mint, Elementary OS, etc)
+### Ubuntu-based Distributions (Ubuntu, Mint, Elementary, etc)
 
-Packages are available in the Launchpad PPA for supported Ubuntu releases.
-Run the following commands in a terminal window:  
+Packages are available in my PPA for current Ubuntu releases.
 
 ```sh
 sudo apt-add-repository -y ppa:teejee2008/ppa
@@ -11,30 +10,61 @@ sudo apt-get update
 sudo apt-get install aptik aptik-gtk
 ```
 
-DEB and RUN packages are available on [Releases](https://github.com/teejee2008/polo/releases) page for older Ubuntu releases which have reached end-of-life.
+If you are unable to install from PPA, you can download the DEB file from GitHub's [Releases](https://github.com/teejee2008/aptik/releases) page. Save the DEB file to your Downloads folder. Open a terminal window and install the package.
+
+```bash
+# 64-bit
+sudo apt install ./aptik-*amd64.deb
+
+# OR
+
+# 32-bit
+sudo apt install ./aptik-*i386.deb
+```
+Install the **aptik-gtk** package if you want a GUI.
+
+Download the RUN file from GitHub's [Releases](https://github.com/teejee2008/aptik-gtk/releases) page and save it to your Downloads folder.  Open a terminal  window and execute the installer.
+
+```bash
+# 64-bit
+sh ./aptik-gtk-*amd64.run
+
+# OR
+
+# 32-bit
+sh ./aptik-gtk-*i386.run
+```
 
 ### Other Linux Distributions
 
-Download the .RUN installer from [Releases](https://github.com/teejee2008/polo/releases) page and execute it in a terminal window: 
+Download the RUN file from GitHub's [Releases](https://github.com/teejee2008/aptik/releases) page and save it to your Downloads folder.  Open a terminal  window and execute the installer.
 
-```sh
+```bash
 # 64-bit
-sudo sh ./aptik*amd64.run
+sh ./aptik-*amd64.run
+
+# OR
 
 # 32-bit
-sudo sh ./aptik*i386.run
+sh ./aptik-*i386.run
 ```
 
-Installer can be used on the following distribution types:
+Install the **aptik-gtk** package if you want a GUI.
 
-* **RedHat** based - Fedora, RedHat, Cent OS, etc (supports **dnf** and **yum**)
-* **Debian** based - Debian, Ubuntu, Linux Mint, Elementary OS, etc (supports **apt**)
-* **Arch** based - Arch Linux, Manjaro, etc (supports **pacman**)
+Download the RUN file from GitHub's [Releases](https://github.com/teejee2008/aptik-gtk/releases) page and save it to your Downloads folder.  Open a terminal  window and execute the installer.
 
+```bash
+# 64-bit
+sh ./aptik-gtk-*amd64.run
 
+# OR
 
+# 32-bit
+sh ./aptik-gtk-*i386.run
+```
 
+Installer can be used on following distribution types:
 
-
-
-## 
+- **RedHat** based - Fedora, RedHat, Cent OS, etc (supports **dnf** and **yum**)
+- **Debian** based - Debian, Ubuntu, Linux Mint, Elementary OS, etc (supports **apt**)
+- **Arch** based - Arch Linux, Manjaro, etc (supports **pacman**)
